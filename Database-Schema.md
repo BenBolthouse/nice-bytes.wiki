@@ -1,25 +1,25 @@
-| 📋        | Users                           |                  |
+| 📋        | `Users`                         | Data Type        |
 | --------- | ------------------------------- | ---------------- |
 | **PK**    | **Id**                          | **serial**       |
 
-| 📋        | UserPasswords                   |                  |
+| 📋        | `UserPasswords`                 | Data Type        |
 | --------- | ------------------------------- | ---------------- |
 | **PK**    | **Id**                          | **serial**       |
 
-| 📋        | UserRoles                       |                  |
+| 📋        | `UserRoles`                     | Data Type        |
 | --------- | ------------------------------- | ---------------- |
 | **PK**    | **Id**                          | **serial**       |
 
-| 📋        | Establishments                  |                  |
+| 📋        | `Establishments`                | Data Type        |
 | --------- | ------------------------------- | ---------------- |
 | **PK**    | **Id**                          | **serial**       |
 
-| 📋        | EstablishmentCollections        |                  |
+| 📋        | `EstablishmentCollections`      | Data Type        |
 | --------- | ------------------------------- | ---------------- |
 | **PK**    | **Id**                          | **serial**       |
 
 Note: Tags are a bonus implementation
 
-| 📋        | Tags                            |                  |
+| 📋        | `Tags`                          | Data Type        |
 | --------- | ------------------------------- | ---------------- |
 | **PK**    | **Id**                          | **serial**       |
