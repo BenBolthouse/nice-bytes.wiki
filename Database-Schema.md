@@ -1,18 +1,17 @@
-| 📋        | `Users`                         | Data Type        |
-| --------- | ------------------------------- | ---------------- |
-| **PK**    | **Id**                          | **serial**       |
+| 📋        | `Users`                         | Data Type            |
+| --------- | ------------------------------- | -------------------- |
+| **PK**    | **Id**                          | **serial**           |
+|           | Username                        | varchar(20), unique, not null  |
+|           | Email                           | varchar(255), unique, not null |
+|           | FirstName                       | varchar(50)          |
+|           | LastName                        | varchar(50)          |
+|           | PasswordHash                    | varchar(255)         |
 
-| 📋        | `UserPasswords`                 | Data Type        |
-| --------- | ------------------------------- | ---------------- |
-| **PK**    | **Id**                          | **serial**       |
-
-| 📋        | `UserRoles`                     | Data Type        |
-| --------- | ------------------------------- | ---------------- |
-| **PK**    | **Id**                          | **serial**       |
-
-| 📋        | `Establishments`                | Data Type        |
-| --------- | ------------------------------- | ---------------- |
-| **PK**    | **Id**                          | **serial**       |
+| 📋        | `Joints`                        | Data Type            |
+| --------- | ------------------------------- | -------------------- |
+| **PK**    | **Id**                          | **serial**           |
+|           | GlobalId                        | UUID                 |
+|           | Name                            | varchar(50), not null|
 
 | 📋        | `EstablishmentCollections`      | Data Type        |
 | --------- | ------------------------------- | ---------------- |
