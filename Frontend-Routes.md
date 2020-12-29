@@ -1,0 +1,1 @@
+A comprehensive list of available frontend routes and their respective resources, and role-based access to those resources.
