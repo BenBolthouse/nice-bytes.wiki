@@ -1,5 +1,7 @@
 # User Stories
 
+Compelling user stories that build value around the service.
+
 The following user stories are (loosely) broken into separate application entities.
 
 ## `Users`
