@@ -37,3 +37,8 @@
 
 #### Acceptance Criteria
 1. **Given** that I am logged in and I am viewing the page of a spot I have physically visited, **when** I select the "Write a review" button **then** I can write and submit a detailed review with a title and a one-to-five star rating, **then** my review will be added immediately to the top of the list of reviews of other users who have visited that spot.
+
+### **As an** unauthenticated user, **I want to** see a list of spots on the homepage ordered by highest rated restaurants first **so that I can** view the most popular restaurants in my town.
+
+#### Acceptance Criteria
+1. **Given** that I am an unauthenticated user, **when** I visit the home page of NiceBytes **then** I see a list of spots that are ordered by highest spot rating.
