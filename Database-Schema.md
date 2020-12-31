@@ -1,3 +1,6 @@
+![](https://app.quickdatabasediagrams.com/#/d/QWG25q)
+
+
 | 📋        | `Users`                         | Data Type            |
 | --------- | ------------------------------- | -------------------- |
 | **PK**    | **id**                          | **serial**           |
