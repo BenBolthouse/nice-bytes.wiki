@@ -12,7 +12,7 @@
 | 📋        | `Reviews`                       | Data Type             |
 | --------- | ------------------------------- | --------------------  |
 | **PK**    | **Id**                          | **serial**            |
-| **FK**    | spotID                          | integer, not nul.     |
+| **FK**    | spotId                          | integer, not null     |
 | **FK**    | userId                          | integer, not null     |
 |           | stars                           | integer MAX(5)        | 
 |           | title                           | varchar(50)           | 
