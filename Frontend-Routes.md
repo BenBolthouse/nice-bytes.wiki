@@ -9,6 +9,9 @@ User registration splash page.
 ## `GET: http://nicebytes.com/login`
 User login splash page.
 
+## `GET: http://nicebytes.com/collections`
+
+
 ## `GET: http://nicebytes.com/collections/:collection`
-Authorized
+Authorized<br>
 Page to display a single user collection.
