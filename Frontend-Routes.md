@@ -21,5 +21,5 @@ Landing page for a spot
 Shows a list of auto-generated and custom user collections.
 
 ## `GET: http://nicebytes.com/collections/:id`
-Authorization: none<br>
+**Authorization**: user<br>
 Page to display a single user collection.
