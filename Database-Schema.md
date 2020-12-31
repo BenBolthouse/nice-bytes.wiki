@@ -1,49 +1,54 @@
 | 📋        | `Users`                         | Data Type            |
 | --------- | ------------------------------- | -------------------- |
 | **PK**    | **Id**                          | **serial**           |
-|           | Username                        | varchar(20), unique, not null  |
-|           | Email                           | varchar(255), unique, not null |
-|           | FirstName                       | varchar(50)          |
-|           | LastName                        | varchar(50)          |
-|           | PasswordHash                    | varchar(255)         |
+|           | username                        | varchar(20), unique, not null  |
+|           | email                           | varchar(50), unique, not null |
+|           | firstName                       | varchar(50)          |
+|           | lastName                        | varchar(50)          |
+|           | passwordHash                    | varchar(255)         |
+|           | created_at                      | timestampz           |
+|           | updated_at                      | timestampz           |
 
 | 📋        | `Reviews`                       | Data Type             |
 | --------- | ------------------------------- | --------------------  |
 | **PK**    | **Id**                          | **serial**            |
-|           | SpotID                          | Integer, not null, FK |
-|           | UserId                          | Integer, not null, FK |
-|           | Stars                           | Integer MAX(5)        | 
-|           | Title                           | Varchar(50)           | 
-|           | Body                            | Text                  | 
+| **FK**    | spotID                          | integer, not nul.     |
+| **FK**    | userId                          | integer, not null     |
+|           | stars                           | integer MAX(5)        | 
+|           | title                           | varchar(50)           | 
+|           | body                            | text                  | 
+|           | created_at                      | timestampz            |
+|           | updated_at                      | timestampz            |
 
 
-| 📋        | `Spots`                         | Data Type            |
+| 📋        | `Spots`                         | Data Type             |
 | --------- | ------------------------------- | --------------------  |
 | **PK**    | **Id**                          | **serial**            |
-|           | GlobalId                        | Integer, not null, FK |
-|           | TypeId                          | Integer, not null, FK |
-|           | Name                            | varchar(50), not null | 
-|           | Description                     | Text                  | 
+|           | name                            | varchar(50), not null | 
+|           | description                     | text                  |
+|           | img_url                         | string                |
+|           | type                            | varchar(50), not null |
+|           | created_at                      | timestampz            |
+|           | updated_at                      | timestampz            | 
 
 
-| 📋        | `Spot Types`                    | Data Type             |
+
+| 📋        | `SpotCollections` (Join)        | Data Type             |
 | --------- | ------------------------------- | --------------------  |
 | **PK**    | **Id**                          | **serial**            |
-|           | Type                            | varchar(20), not null |
-
-| 📋        | `Collection Spots` (Join)       | Data Type             |
-| --------- | ------------------------------- | --------------------  |
-| **PK**    | **Id**                          | **serial**            |
-|           | UserId                          | Integer, not null, FK |
-|           | SpotId                          | Integer, not null, FK |
-|           | hasVisited                      | Boolean               |
-|           | wantToVisit                     | Boolean               |
+| **FK**    | collectionId                    | integer, not null     |
+| **FK**    | spotId                          | integer, not null     |
+|           | created_at                      | timestampz            |
+|           | updated_at                      | timestampz            |
 
 
-| 📋        | `EstablishmentCollections`      | Data Type        |
+| 📋        | `Collections`                   | Data Type        |
 | --------- | ------------------------------- | ---------------- |
 | **PK**    | **Id**                          | **serial**       |
-|           | Name                            | Varchar(50)      |
+|           | name                            | varchar(50)      |
+| **FK**    | userId                          | integer, not null|
+|           | created_at                      | timestampz       |
+|           | updated_at                      | timestampz       |
 
 
 
@@ -53,3 +58,5 @@ Note: Tags are a bonus implementation
 | 📋        | `Tags`                          | Data Type        |
 | --------- | ------------------------------- | ---------------- |
 | **PK**    | **Id**                          | **serial**       |
+|           | created_at                      | timestampz           |
+|           | updated_at                      | timestampz           |
