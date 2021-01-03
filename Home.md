@@ -14,13 +14,16 @@ For a list of technologies, environment setup, etc. see the [readme](https://git
 
 ## Table of Contents
 ### 1. [MVP Features List](https://github.com/BenBolthouse/nice-bytes/wiki/MVP-Features-List)
-A list of ongoing feature developments and their respective MVP's.
+List of MVP features with related user stories.
 
 ### 2. [User Stories](https://github.com/BenBolthouse/nice-bytes/wiki/User-Stories)
-Compelling user stories that build value around the service.
+NiceBytes interaction from the point of view of the end user.
 
 ### 3. [Database Schema](https://github.com/BenBolthouse/nice-bytes/wiki/Database-Schema)
-Relational database schema for the Postgres datastore for NiceBytes.
+Relational database schema for the Postgres datastore.
 
 ### 4. [Frontend Routes](https://github.com/BenBolthouse/nice-bytes/wiki/Frontend-Routes)
 A comprehensive list of available frontend routes and their respective resources, and role-based access to those resources.
+
+### 5. [API Routes](https://github.com/BenBolthouse/nice-bytes/wiki/API-Routes)
+RESTful API service endpoints.
