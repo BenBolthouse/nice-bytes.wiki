@@ -1,3 +1,55 @@
+### `POST http://nicebytes.com/api/collections`
+
+#### Summary
+Adds a new collection to the user's account. User must be authenticated; `userId` is retrieved from the JWT claims to make the association.
+
+#### Responses
+* Unauthenticated requests respond code `403 Forbidden`.
+* Authenticated requests that query non-existent records return `404 Not Found`.
+* Authenticated requests that query existing records return the UUID of the newly-created `Collections` record as `201 Created`.
+
+#### Database Action
+Creates a new `Collections` record that relates to a `Users` record.
+
+#### Body Parameters
+| Param                     | Data Type                 | Notes                     |
+| ------------------------- | ------------------------- | ------------------------- |
+| `name`                    | string                    | Required                  |
+
+#### Example Request
+```
+{
+  "name": "Favorite Thai Food"
+}
+```
+
+#### Example Success Response
+```
+{
+  "id": "91495ad2-ea0c-42f0-b9e3-a1e0ba80d28a"
+}
+```
+
+### `DELETE http://nicebytes.com/api/collections/:id`
+
+#### Summary
+Deletes a new collection from the user's account. User must be authenticated; `userId` is retrieved from the JWT claims to make the association.
+
+#### Responses
+* Unauthenticated requests respond code `403 Forbidden`.
+* Authenticated requests that query non-existent records return `404 Not Found`.
+* Authenticated requests that query existing records return `204 No Content` upon deleting the `Collections` record.
+
+#### URL Parameters
+| Param                     | Data Type                 | Notes                     |
+| ------------------------- | ------------------------- | ------------------------- |
+| `id`                      | string                    | Required: the UUID of the `Collections` record. |
+
+#### Example Request
+```
+http://nicebytes.com/api/collections/91495ad2-ea0c-42f0-b9e3-a1e0ba80d28a
+```
+
 ### `POST http://nicebytes.com/api/collections/spot`
 
 #### Summary
