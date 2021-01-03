@@ -35,8 +35,9 @@
 
 **Given** that I am a new user without an account...<br>
 **when** I arrive at any page of the website **then** the website presents me a link to register for an account<br>
-**when** I arrive at the registration page **then** I can request to register by choosing a username and password<br>
-**when** I succesfully register my new account **then** I am automatically logged into NiceBytes and arrive back at the page I was prior to registration<br>
+**when** I arrive at the registration page **then** I request to register by choosing a username and password<br>
+**when** I make a mistake on my registration request **then** I am told which information was invalid while registering<br>
+**when** I succesfully register my new account **then** I am automatically logged into NiceBytes and arrive back at the page I was viewing prior to registration<br>
 
 ...
 ...
@@ -45,7 +46,7 @@
 ## User Login & Logout
 ---
 > **As an** _unauthenticated_ user, **I want to** login to my NiceBytes account **so that I can** access privileged content and features.<br>
-**As an** _authenticated_ user, **I want to** logout of my NiceBytes account **so that I can** prevent others from maliciously accessing my private account information.
+> **As an** _authenticated_ user, **I want to** logout of my NiceBytes account **so that I can** prevent others from maliciously accessing my private account information.
 
 **Owner**: Ben
 
@@ -53,17 +54,45 @@
 
 1.  - [ ] How does the NiceBytes application handle secure login?
     1.  - [ ] NiceBytes leverages JWT authentication in Node for secure login
+1.  - [ ] How long will a user remain logged in until they are automatically logged out due to inactivity?
+    1.  - [ ] 24 hours
+    1.  - [ ] A user's session expiration and JWT expiration will be set 24 hours from the time of the user's last HTTP request
+1.  - [ ] How is a user made aware that they are logged in or logged out of the web application?
+    1.  - [ ] A component of the website that shows on every page displays the username and other details of the user while logged in
+    1.  - [ ] The abovementioned component instead shows a prompt to login or register if the user is not logged in
 1.  - [ ] Where can a user go to login?
     1.  - [ ] A dedicated login page located at the url `http://nicebytes.com/login`
-    1.  - [ ] Links to the dedicated login page are visible from every page of the website, along with registration links
-1.  - [ ] How does a user visually know that they are logged in or logged out of the web application?
-    1.  - [ ] 
+    1.  - [ ] Links to the dedicated login page are visible from every page of the website
+1.  - [ ] What information does the user need to provide to login?
+    1.  - [ ] The user's email address
+    1.  - [ ] The user's chosen password
+1.  - [ ] What happens when the user submits their request to login?
+    1.  - [ ] If the request is invalid then the login view notifies the user of which fields to correct
+    1.  - [ ] If the request is valid and the login is successful then return the user to the location that they were in prior to login
+    1.  - [ ] If successful, the user receives a JWT from the application and is authorized to access certain resources until logout
+1.  - [ ] Where can a user go to logout?
+    1.  - [ ] The webpage component that displays the username of the logged in user also presents an option to log out
+1.  - [ ] What happens when the user submits thier request to logout?
+    1.  - [ ] They are redirected to the login page
 
 #### Acceptance Criteria
 
-1. **Given** that I am not logged in and do not have an account, **when** I arrive at any page of the website **then** the website presents me an option to create an account, **then** I input and submit the minimum criteria for having an account, **then** the website automatically logs me in with my account details, **then** finally, I arrive back at the page that I was visiting to continue browsing as an authenticated user.
+**Given** that I **AM NOT** logged in and **DO** have an account...<br>
+**when** I arrive at any page of the website **then** I don't see my username in the user component, and the website presents me a link to login<br>
+**when** I arrive at the login page **then** I request to login with my email and password<br>
+**when** I make a mistake on my login request **then** I am told which information was invalid while logging in<br>
+**when** I successfully log in **then** I arrive back at the page I was viewing prior to login<br>
+<br>
 
-### **As an** authenticated user, **I want to** view a list of restaurants (spots) **so that I can** visit, eat/drink and then rate and review my experience.
+**Given** that I **AM** logged in...<br>
+**when** I select the logout option in my account information **then** I am securely logged out of my account and I am redirected to the login page<br>
+
+...
+...
+
+## Homepage Spots List
+---
+> **As an** authenticated user, **I want to** view a list of restaurants (spots) **so that I can** visit, eat/drink and then rate and review my experience.
 
 **Owner**: Ryan
 
@@ -71,7 +100,12 @@
 
 1. **Given** that I am logged in, **when** I arrive at the homepage **then** I see a list of spots in the area that I could visit and review.
 
-### **As a** user, **I want to** view a detailed page about a spot **so that I can** better understand what a spot offers through the description, location and pictures.
+...
+...
+
+## Spot Landing Page
+---
+> **As a** user, **I want to** view a detailed page about a spot **so that I can** better understand what a spot offers through the description, location and pictures.
 
 **Owner**: Austin
 
@@ -79,13 +113,25 @@
 
 1. **Given** that I am logged in, **when** I arrive at the homepage **then** I see a list of spots in the area that I could visit and review, **then** I can select a spot to learn more, **then** I am directed to a page dedicated to the spot, **then** finally, I can view pictures of and read more about the spot.
 
-### **As an** authenticated user, **I want to** have two user spot collections on account creation **so that I can** have some collections to add to immediately upon creating my account.
+...
+...
+
+## Auto-Generated Spot Collections
+---
+> **As an** authenticated user, **I want to** have two user spot collections on account creation **so that I can** have some collections to add to immediately upon creating my account.
 
 **Owner**: Reed
 
 #### Acceptance Criteria
 
 1. **Given** that I am logged in and previously created an account, **when** I mark spots as "want to visit", "have visited" **then** I want the website to put those spots in auto-generated collections of the same name.
+
+...
+...
+
+
+
+
 
 ### **As an** authenticated user, **I want to** mark that I want to visit a spot **so that I can** keep track of the spots that I want to visit.
 
