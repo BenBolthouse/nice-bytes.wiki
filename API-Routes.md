@@ -1,7 +1,7 @@
-## `POST http://nicebytes.com/api/collections/spot`
+### `POST http://nicebytes.com/api/collections/spot`
 
 #### Summary
-Adds a spot to a user's spot collection. User must be authenticated; `userId` is retrieved from the session on the server to make the association.
+Adds a spot to a user's spot collection. User must be authenticated; `userId` is retrieved from the JWT claims to make the association.
 
 #### Responses
 * Unauthenticated requests respond code `403 Forbidden`.
@@ -32,10 +32,10 @@ Creates a new `CollectionSpots` join table record that relates records from `Col
 }
 ```
 
-## `DELETE http://nicebytes.com/api/collections/spot/:id`
+### `DELETE http://nicebytes.com/api/collections/spot/:id`
 
 #### Summary
-Removes a spot from a user's spot collection. User must be authenticated; `userId` is retrieved from the session on the server to make the association.
+Removes a spot from a user's spot collection. User must be authenticated; `userId` is retrieved from JWT claims to make the association.
 
 #### Responses
 * Unauthenticated requests respond code `403 Forbidden`.
@@ -55,10 +55,10 @@ Deletes the requested `CollectionSpots` record.
 http://nicebytes.com/api/collections/spot/91495ad2-ea0c-42f0-b9e3-a1e0ba80d28a
 ```
 
-## `POST http://nicebytes.com/api/spots/review`
+### `POST http://nicebytes.com/api/spots/review`
 
 #### Summary
-Adds a review to a spot that a user has visited. User must be authenticated; `userId` is retrieved from the session on the server to make the association.
+Adds a review to a spot that a user has visited. User must be authenticated; `userId` is retrieved from JWT claims to make the association.
 
 #### Responses
 * Unauthenticated requests respond code `403 Forbidden`.
