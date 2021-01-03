@@ -1,5 +1,7 @@
 ## New User Registration
+
 ---
+
 > **As an** _unauthenticated_ user, **I want to** register for a NiceBytes account **so that I can** accept privilege to use features that are only available for those who have an account.
 
 **Owner**: Ben
@@ -33,7 +35,7 @@
 
 #### Acceptance Criteria
 
-**Given** that I am a new user without an account...<br>
+**given** that I am a new user without an account...<br>
 **when** I arrive at any page of the website **then** the website presents me a link to register for an account<br>
 **when** I arrive at the registration page **then** I request to register by choosing a username and password<br>
 **when** I make a mistake on my registration request **then** I am told which information was invalid while registering<br>
@@ -42,11 +44,11 @@
 ...
 ...
 
-
 ## User Login & Logout
+
 ---
-> **As an** _unauthenticated_ user, **I want to** login to my NiceBytes account **so that I can** access privileged content and features.<br>
-> **As an** _authenticated_ user, **I want to** logout of my NiceBytes account **so that I can** prevent others from maliciously accessing my private account information.
+
+> **As an** _unauthenticated_ user, **I want to** login to my NiceBytes account **so that I can** access privileged content and features.<br> > **As an** _authenticated_ user, **I want to** logout of my NiceBytes account **so that I can** prevent others from maliciously accessing my private account information.
 
 **Owner**: Ben
 
@@ -77,7 +79,7 @@
 
 #### Acceptance Criteria
 
-**Given** that I **AM NOT** logged in and **DO** have an account...<br>
+**given** that I **AM NOT** logged in and **DO** have an account...<br>
 **when** I arrive at any page of the website **then** I don't see my username in the user component, and the website presents me a link to login<br>
 **when** I arrive at the login page **then** I request to login with my email and password<br>
 **when** I make a mistake on my login request **then** I am told which information was invalid while logging in<br>
@@ -90,77 +92,138 @@
 ...
 ...
 
-## Homepage Spots List
+## Spots List
+
 ---
+
 > **As an** authenticated user, **I want to** view a list of restaurants (spots) **so that I can** visit, eat/drink and then rate and review my experience.
 
 **Owner**: Ryan
 
+#### Q & A
+
+1.  - [ ] Where can a user see a list of spots?
+    1.  - [ ] The home page of the website
+    1.  - [ ] Authenticated users can see a list of spots with identical order and level of detail in their collections pages
+1.  - [ ] Can unauthenticated users see the list of spots?
+    1.  - [ ] Yes, unauthenticated users can see spots and visit spot landing pages
+1.  - [ ] In what manner are spots ordered by default in the list?
+    1.  - [ ] Spots are ordered by average user review rating decending
+1.  - [ ] What spot details can be seen in each spot listing?
+    1.  - [ ] Spot name
+    1.  - [ ] Short (truncated) spot description
+    1.  - [ ] Spot picture
+    1.  - [ ] Link to the spot's landing page
+1.  - [ ] What happens if there are no spots to view in the list?
+    1.  - [ ] A DOM element tells the user that the list is empty
+
 #### Acceptance Criteria
 
-1. **Given** that I am logged in, **when** I arrive at the homepage **then** I see a list of spots in the area that I could visit and review.
+**given** that I am a user of the site [without regard to authorization]...<br>
+**when** I arrive at the homepage **then** I see a list of spots in the local area<br>
+**when** there are no spots in my local area **then** I see a message in the list indicating that the list is empty<br>
+**when** I select a link for a spot **then** I am taken to the spot's landing page<br>
 
 ...
 ...
 
 ## Spot Landing Page
+
 ---
-> **As a** user, **I want to** view a detailed page about a spot **so that I can** better understand what a spot offers through the description, location and pictures.
+
+> **As a** user, **I want to** view a detailed page about a spot **so that I can** better understand what a spot offers through the description, location, picture and review.
 
 **Owner**: Austin
 
+#### Q & A
+
+1.  - [ ] What does the spot's landing page have that it doesn't have in list view?
+    1.  - [ ] Lists only contain a spot's title, picture and description
+    1.  - [ ] Landing pages contain a full description of the place along with user reviews
+    1.  - [ ] Buttons to add the spot to collections, including two "quick add" buttons for "Have visited" and "Want to visit", that can only be seen and used by authorized users
+1.  - [ ] What can an authorized user do that an anauthorized user cannot in a landing page?
+    1.  - [ ] Authorized users can select buttons "Want to visit" and "Visited" on the landing page to add them to auto-generated collections
+    1.  - [ ] Authorized users can add a spot to a custom collection using a dropdown select element
+    1.  - [ ] Authorized users can leave reviews for a spot if they have marked the spot as "visited"
+1.  - [ ] What can be seen in the "Add to a collection" dropdown?
+    1.  - [ ] A list containing _only_ the user's custom collections, not including "Have visited" and "Want to visit" collections
+
 #### Acceptance Criteria
 
-1. **Given** that I am logged in, **when** I arrive at the homepage **then** I see a list of spots in the area that I could visit and review, **then** I can select a spot to learn more, **then** I am directed to a page dedicated to the spot, **then** finally, I can view pictures of and read more about the spot.
+**given** that I **AM NOT** logged in...<br>
+**when** I navigate to a spot's landing page **then** I see more granular detail about the place including reviews, a picture and a full description<br>
+**when** I try to use a feature on a spot's landing page that is reserved for authorized accounts **then** I am prompted to login or register<br>
+<br>
+
+**given** that I **AM** logged in...<br>
+**when** I navigate to a spot's landing page **then**, in addition to the spot's description, image, etc...
+
+- Two collection quick-add buttons "Have visited" and "Want to visit" are available
+- A selection dropdown is available to add the spot to one of my custom collections
+- A "Write review" button is available _only_ when I have marked this spot as "Have visited"
 
 ...
 ...
 
 ## Auto-Generated Spot Collections
+
 ---
+
 > **As an** authenticated user, **I want to** have two user spot collections on account creation **so that I can** have some collections to add to immediately upon creating my account.
 
 **Owner**: Reed
 
+#### Q & A
+
+1.  - [ ] Why the need for auto-generated collections?
+    1.  - [ ] Because without them there would be no way to collect spots marked "Have visited" and "Want to visit"
+1.  - [ ] What is unique about auto-generated collections from other collections?
+    1.  - [ ] Auto-generated spot collections do not show up in "Add to collection" dropdowns
+    1.  - [ ] Auto-generated spot collections cannot be modified or deleted
+1.  - [ ] How will auto-generated collections be added to accounts on creation?
+    1.  - [ ] Collection relations have a field "isAutoGenerated" which is set to true, preventing deletion and modification
+    1.  - [ ] Two collections records with titles "Have visited" and "Want to visit" will be created upon registration and marked
+
 #### Acceptance Criteria
 
-1. **Given** that I am logged in and previously created an account, **when** I mark spots as "want to visit", "have visited" **then** I want the website to put those spots in auto-generated collections of the same name.
+**given** that I **AM** logged in...<br>
+**when** I visit a spot's landing page and select "Want to visit" or "Have visited" **then** the spot is added to a premade collection for "Want to visit" or "Have visited"<br>
 
 ...
 ...
 
+## User Reviews
 
+---
 
-
-
-### **As an** authenticated user, **I want to** mark that I want to visit a spot **so that I can** keep track of the spots that I want to visit.
-
-**Owner**: Austin
-
-#### Acceptance Criteria
-
-1. **Given** that I am logged in and I am viewing the page of a spot I want to physically visit, **when** I select the "Want to visit" button **then** the spot will be added to my auto-generated "want to visit" collection.
-
-### **As an** authenticated user, **I want to** mark that I have visited a spot **so that I can** keep track of which spots I have visited.
+> **As an** authenticated user, **I want to** leave a review on a spot that I have visited **so that I can** share my experiences with other users.
 
 **Owner**: Austin
 
+#### Q & A
+
+1.  - [ ] Who can leave a review on a spot?
+    1.  - [ ] Authorized users, only
+    1.  - [ ] Users who have already added that spot to their "Have visited" collection
+1.  - [ ] How are reviews presented to the user?
+    1.  - [ ] In a list ordered by review date decending
+    1.  - [ ] A user's own review is anchored to the top of the review list irrespective of date ordering and continues to be anchored there after DOM refreshes
+1.  - [ ] Can reviews be deleted after they are written?
+    1.  - [ ] Reviews can be deleted by the user who wrote them
+    1.  - [ ] Reviews are automatically deleted when a user removes the reviewed spot from their "Have visited" collection
+1.  - [ ] Can reviews be modified?
+    1.  - [ ] For the sake of simplicity, no.
+1.  - [ ] What does a review consist of?
+    1.  - [ ] Title (short string)
+    1.  - [ ] Body (text)
+    1.  - [ ] Star rating (1 to 5)
+
 #### Acceptance Criteria
 
-1. **Given** that I am logged in and I am viewing the page of a spot I have physically visited, **when** I select the "Visited" button **then** the spot will be added to my auto-generated "have visited" collection.
+**given** that I **AM** logged in...<br>
+**when** I select "Write review" on a spot landing page for a spot I **HAVE NOT** yet marked as "Have visited" **then** I am warned that I cannot write a review without first visiting the spot<br>
+**when** I select "Write review" on a spot landing page for a spot I **HAVE** marked as "Have visited" **then** I am allowed to create a title, body and rating for the spot<br>
+**when** I decide to remove a spot from my "Have visited" collection **then** I am warned that any related reviews will be deleted and given the option to either continue or cancel<br>
 
-### **As an** authenticated user, **I want to** write a review on a spot that I have visited **so that I can** share unique insight with other users about my experiences.
-
-**Owner**: Ryan
-
-#### Acceptance Criteria
-
-1. **Given** that I am logged in and I am viewing the page of a spot I have physically visited, **when** I select the "Write a review" button **then** I can write and submit a detailed review with a title and a one-to-five star rating, **then** my review will be added immediately to the top of the list of reviews of other users who have visited that spot.
-
-### **As a** user, **I want to** see a list of spots on the homepage ordered by highest rated restaurants first **so that I can** view the most popular restaurants in my town.
-
-**Owner**: Reed
-
-#### Acceptance Criteria
-
-1. **Given** that I am an unauthenticated user, **when** I visit the home page of NiceBytes **then** I see a list of spots that are ordered by highest spot rating.
+...
+...
