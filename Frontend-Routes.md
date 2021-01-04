@@ -4,11 +4,11 @@ A comprehensive list of available frontend routes and their respective resources
 Authorization: none<br>
 Home page of the website.
 
-## `GET: http://nicebytes.com/signup`
+## `GET: http://nicebytes.com/users/signup`
 **Authorization**: none<br>
 User registration splash page.
 
-## `GET: http://nicebytes.com/login`
+## `GET: http://nicebytes.com/users/login`
 **Authorization**: none<br>
 User login splash page.
 
