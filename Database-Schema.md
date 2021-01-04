@@ -45,7 +45,7 @@
 | 📋        | `Collections`                   | Data Type        |
 | --------- | ------------------------------- | ---------------- |
 | **PK**    | **id**                          | **serial**       |
-|           | name                            | varchar(50)      |
 | **FK**    | userId                          | integer, not null|
+|           | name                            | varchar(50)      |
 |           | createdAt                       | timestampz       |
 |           | updatedAt                       | timestampz       |
