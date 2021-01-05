@@ -55,7 +55,7 @@
 #### Q & A
 
 1.  - [ ] How does the NiceBytes application handle secure login?
-    1.  - [ ] NiceBytes leverages JWT authentication in Node for secure login
+        - [ ] NiceBytes uses session to manage user login
 1.  - [ ] How long will a user remain logged in until they are automatically logged out due to inactivity?
     1.  - [ ] 24 hours
     1.  - [ ] A user's session expiration and JWT expiration will be set 24 hours from the time of the user's last HTTP request
