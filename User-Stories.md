@@ -108,7 +108,7 @@
 1.  - [ ] Can unauthenticated users see the list of spots?
     1.  - [ ] Yes, unauthenticated users can see spots and visit spot landing pages
 1.  - [ ] In what manner are spots ordered by default in the list?
-    1.  - [ ] Spots are ordered by average user review rating decending
+    1.  - [ ] Spots are ordered alphabetically
 1.  - [ ] What spot details can be seen in each spot listing?
     1.  - [ ] Spot name
     1.  - [ ] Short (truncated) spot description
