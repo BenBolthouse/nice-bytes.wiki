@@ -1,5 +1,5 @@
 # Welcome to the NiceBytes wiki!
-**[NiceBytes URL](http://about:blank)**<br>
+**[NiceBytes Live Page](https://nice-bytes.herokuapp.com/)**<br>
 **[NiceBytes Readme](https://github.com/BenBolthouse/nice-bytes)**<br>
 
 [NiceBytes](http://about:blank) is a clone of the popular website [GoodReads](https://www.goodreads.com/) where NiceBytes reviews restaurants in the same way that GoodReads reviews books. More information will be provided in this wiki throughout project development.
